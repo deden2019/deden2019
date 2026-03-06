@@ -23,3 +23,5 @@
 
 ## Contact
 - Email: dedensaputra123@gmail.com
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=deden2019&show_icons=true&theme=dark)
